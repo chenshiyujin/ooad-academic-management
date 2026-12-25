@@ -23,9 +23,10 @@
 
 ## 远程仓库与分工协作
 
-- GitHub 私有仓库：<https://github.com/chenshiyujin/ooad-academic-management>
-- 加入方式：把 GitHub 用户名发给仓库管理员，管理员在仓库的 `Settings → Collaborators` 中邀请；成员接受邀请后才能访问。
+- GitHub 公开仓库：<https://github.com/chenshiyujin/ooad-academic-management>
+- 访问方式：直接把链接发给成员，无需邀请即可查看、克隆或下载。
 - 克隆方式：`git clone https://github.com/chenshiyujin/ooad-academic-management.git`（也可以使用 GitHub Desktop）。
+- 直接向 `main` 推送需要管理员在仓库的 `Settings → Collaborators` 中添加写权限；没有写权限的成员可以先 Fork，修改后提交 Pull Request。
 - 每个成员只修改自己负责的模块；推送前先获取远端更新，遇到冲突先沟通，不要强行覆盖他人的文件。
 
 ## 仓库怎么用
@@ -48,6 +49,6 @@
 2. `.asta` 和 `.docx` 是二进制文件，Git 不能自动合并。同一个文件同一时间只让一个人修改，其他人给意见。
 3. 密钥、密码、Token 不进入仓库；Office 临时文件和 Astah 锁文件不进入仓库。
 4. 图跟随业务范围走：负责范围内有状态变化，就由该模块负责人交状态图；不能留给其他人代画。
-5. 远程仓库是私有的，只邀请本组成员；仓库管理员负责邀请成员和维护发布权限。
+5. 公开链接提供读取、克隆和下载权限；Git 写权限需要管理员单独授予，不要把访问令牌发到群里。
 
 当前状态：已建立目录和模板，五个模块尚未填写。
