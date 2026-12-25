@@ -21,6 +21,13 @@
 
 分工表是简洁的责任索引，完整功能以 PPT 为准；01、02 都必须同时包括录入和查询。
 
+## 远程仓库与分工协作
+
+- GitHub 私有仓库：<https://github.com/chenshiyujin/ooad-academic-management>
+- 加入方式：把 GitHub 用户名发给仓库管理员，管理员在仓库的 `Settings → Collaborators` 中邀请；成员接受邀请后才能访问。
+- 克隆方式：`git clone https://github.com/chenshiyujin/ooad-academic-management.git`（也可以使用 GitHub Desktop）。
+- 每个成员只修改自己负责的模块；推送前先获取远端更新，遇到冲突先沟通，不要强行覆盖他人的文件。
+
 ## 仓库怎么用
 
 每个人在 `modules/<模块>/` 里完成自己的 OOAD 包：
@@ -41,6 +48,6 @@
 2. `.asta` 和 `.docx` 是二进制文件，Git 不能自动合并。同一个文件同一时间只让一个人修改，其他人给意见。
 3. 密钥、密码、Token 不进入仓库；Office 临时文件和 Astah 锁文件不进入仓库。
 4. 图跟随业务范围走：负责范围内有状态变化，就由该模块负责人交状态图；不能留给其他人代画。
-5. 现在是本地 Git 仓库，远程 GitHub 仓库尚未创建。
+5. 远程仓库是私有的，只邀请本组成员；仓库管理员负责邀请成员和维护发布权限。
 
 当前状态：已建立目录和模板，五个模块尚未填写。
