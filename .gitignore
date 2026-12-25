@@ -1,0 +1,14 @@
+# Windows/macOS 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office 临时文件
+~$*
+
+# Astah 编辑时生成的锁文件和临时文件
+*.lock
+*.tmp
+
+# 本地备份
+*.bak
